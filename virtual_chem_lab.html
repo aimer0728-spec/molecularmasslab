@@ -171,7 +171,7 @@
             const checkAnswer = () => {
                 if (!w2 || submitted) return;
                 const w = w1 - w2;
-                const T_kelvin = labConditions.t + 273.15;
+                const T_kelvin = labConditions.t + 273;
                 const V_liter = volume / 1000;
                 const correctM = (w * R * T_kelvin) / (labConditions.P * V_liter);
 
